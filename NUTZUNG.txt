@@ -1,0 +1,29 @@
+Cockpit Passthrough - Nutzungsbedingungen
+Copyright (c) 2026 Alexander Nübel. Alle Rechte vorbehalten.
+
+1. Erlaubt ist die kostenlose private Nutzung.
+2. Verkauf, Veränderung, Veröffentlichung und Weitergabe an andere sind nur
+   mit Zustimmung von Alexander Nübel erlaubt. Gesetzliche Rechte bleiben
+   unberührt.
+3. Das Programm ist ein privates Hobbyprojekt im Alpha-Stadium. Es wird kostenlos und so
+   bereitgestellt, wie es ist, ohne Zusage, dass es fehlerfrei ist oder auf
+   jedem System läuft.
+4. Die Nutzung erfolgt auf eigene Gefahr. Gehaftet wird nur bei Vorsatz und
+   grober Fahrlässigkeit, bei Schäden an Leben, Körper oder Gesundheit und
+   soweit das Gesetz eine Haftung zwingend vorschreibt.
+5. Das Programm klinkt sich als OpenXR-Schicht in VR-Spiele ein. Wie
+   Anti-Cheat-Systeme von Online-Spielen darauf reagieren, ist nicht geprüft.
+   Bitte vorher die Regeln des jeweiligen Spiels beachten.
+6. In VR ist die echte Umgebung nur teilweise sichtbar. Bitte für einen
+   sicheren Platz sorgen.
+7. Beim Start fragt das Programm bei GitHub, ob es eine neue Version gibt.
+   Dabei wird technisch bedingt die IP-Adresse an GitHub übertragen. Für
+   GitHub gilt dessen eigene Datenschutzerklärung. Die Abfrage lässt sich im
+   Programm abschalten. Weitere Daten
+   werden nicht gesendet. Einstellungen liegen nur auf dem eigenen PC.
+
+Dieses Projekt steht in keiner Verbindung zu Elgato/Corsair, Meta, Virtual
+Desktop, Fanatec, Pimax oder den Spieleherstellern. Genannte Namen und Marken
+gehören ihren Inhabern.
+
+Enthaltene freie Software: siehe "Lizenzen Dritter.txt".
