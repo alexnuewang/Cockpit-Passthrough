@@ -1,14 +1,14 @@
 # Cockpit Passthrough
 
-**Dein echtes Stream Deck im VR-Cockpit sehen, ohne die Brille abzunehmen.**
+**Deine echte Buttonbox im VR-Cockpit sehen, ohne die Brille abzunehmen.** Auch für Elgato Stream Deck.
 
-Cockpit Passthrough blendet einen Ausschnitt deiner echten Umgebung in VR-Spiele ein: dein Stream Deck, eine Buttonbox oder alles andere, was fest an deinem Rig sitzt. Es erscheint auf Knopfdruck am Lenkrad, per Tastenkürzel oder wenn du mit der Hand darauf zeigst.
+Cockpit Passthrough blendet einen Ausschnitt deiner echten Umgebung in VR-Spiele ein: deine Buttonbox, ein Tastenfeld wie das Elgato Stream Deck oder alles andere, was fest an deinem Rig sitzt. Es erscheint auf Knopfdruck am Lenkrad, per Tastenkürzel oder wenn du mit der Hand darauf zeigst.
 
 > **Alpha:** Das ist eine frühe Testversion. Sie funktioniert, kann aber Fehler enthalten und sich noch stark ändern. Rückmeldungen helfen sehr.
 
 ![Oberfläche](bilder/start.png)
 
-> **English:** Cockpit Passthrough shows your real Stream Deck or button box inside OpenXR VR games, toggled by a wheel button, a hotkey or your hand. This is an early alpha. The program and its guide are currently available in German only.
+> **English:** Cockpit Passthrough shows your real button box (or a key pad such as the Elgato Stream Deck) inside OpenXR VR games, toggled by a wheel button, a hotkey or your hand. This is an early alpha. The program and its guide are currently available in German only.
 
 ## Was es kann
 
