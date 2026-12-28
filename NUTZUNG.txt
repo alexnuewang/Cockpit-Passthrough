@@ -11,9 +11,12 @@ Copyright (c) 2026 Alexander Nübel. Alle Rechte vorbehalten.
 4. Die Nutzung erfolgt auf eigene Gefahr. Gehaftet wird nur bei Vorsatz und
    grober Fahrlässigkeit, bei Schäden an Leben, Körper oder Gesundheit und
    soweit das Gesetz eine Haftung zwingend vorschreibt.
-5. Das Programm klinkt sich als OpenXR-Schicht in VR-Spiele ein. Wie
-   Anti-Cheat-Systeme von Online-Spielen darauf reagieren, ist nicht geprüft.
-   Bitte vorher die Regeln des jeweiligen Spiels beachten.
+5. Das Programm klinkt sich als OpenXR-Schicht in VR-Spiele ein. Anti-
+   Cheat-Systeme von Online-Spielen können das als unerlaubten Eingriff
+   werten, das Spiel am Start hindern oder beenden und schlimmstenfalls das
+   Spielkonto sperren. Geprüft ist das bisher für kein Spiel. Bitte vorher
+   die Regeln des jeweiligen Spiels beachten und im Zweifel beim Anbieter
+   nachfragen.
 6. In VR ist die echte Umgebung nur teilweise sichtbar. Bitte für einen
    sicheren Platz sorgen.
 7. Beim Start fragt das Programm bei GitHub, ob es eine neue Version gibt.

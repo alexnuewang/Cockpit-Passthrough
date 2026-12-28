@@ -10,6 +10,8 @@ Cockpit Passthrough blendet einen Ausschnitt deiner echten Umgebung in VR-Spiele
 
 > **English:** Cockpit Passthrough shows your real button box (or a key pad such as the Elgato Stream Deck) inside OpenXR VR games, toggled by a wheel button, a hotkey or your hand. This is an early alpha. The program and its guide are currently available in German only.
 
+> **⚠️ Vorsicht bei Online-Rennen:** Das Programm klinkt sich als OpenXR-Zusatz in das Spiel ein. Anti-Cheat-Systeme können das als unerlaubten Eingriff werten. Das Spiel startet dann vielleicht nicht oder beendet sich, und im schlimmsten Fall wird dein Spielkonto gesperrt. Geprüft ist das bisher für kein Spiel. Frag im Zweifel beim Anbieter nach und klicke vorher im Reiter „Start“ bei „In VR-Spielen“ auf „Ausschalten“.
+
 ## Was es kann
 
 - Ein oder mehrere Fenster, frei in Größe, Lage und Form
@@ -48,7 +50,6 @@ Das Programm fragt bei GitHub nach neuen Versionen und spielt sie erst ein, wenn
 ## Bitte beachten
 
 - In VR siehst du deine echte Umgebung nur teilweise. Sorge für einen sicheren Platz.
-- Wie Anti-Cheat-Systeme von Online-Spielen reagieren, ist nicht geprüft. Beachte die Regeln des Spiels.
 - Die Nutzung erfolgt auf eigene Gefahr.
 
 ## Fehler oder Wünsche
