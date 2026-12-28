@@ -1,0 +1,40 @@
+name: Wunsch oder Idee
+description: Etwas fehlt dir oder ließe sich verbessern. (Suggest a feature, English is fine.)
+title: "[Wunsch] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Idee! Das ist ein Hobbyprojekt, nicht jeder Wunsch lässt sich umsetzen. Gelesen wird aber jeder.
+        **Dieser Eintrag ist öffentlich.** Bitte keine privaten Daten hineinschreiben.
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was wünschst du dir?
+    validations:
+      required: true
+  - type: textarea
+    id: wofuer
+    attributes:
+      label: Wofür brauchst du das?
+      description: Beschreib kurz die Situation. Oft gibt es dafür schon einen Weg oder eine einfachere Lösung.
+    validations:
+      required: true
+  - type: dropdown
+    id: brille
+    attributes:
+      label: Brille
+      options:
+        - Meta Quest oder Pico
+        - Pimax SLAM
+        - Pimax Lighthouse
+        - Andere Brille
+        - Spielt keine Rolle
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "zum Beispiel v63 Alpha"

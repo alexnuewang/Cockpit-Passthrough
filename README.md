@@ -53,7 +53,7 @@ Das Programm fragt bei GitHub nach neuen Versionen und spielt sie erst ein, wenn
 
 ## Fehler oder Wünsche
 
-Schreib unter [Issues](../../issues), welche Brille, welches Spiel und welche Version du nutzt. Hilfreich ist die Datei `Protokoll.txt` aus dem Einstellungsordner. Schau sie vorher durch, denn alles hier ist öffentlich.
+Dafür gibt es zwei kurze Formulare: [**Fehler melden oder Wunsch schicken**](../../issues/new/choose). Du brauchst dazu ein kostenloses GitHub-Konto. Schau vorher kurz unter [Issues](../../issues), ob es deinen Punkt schon gibt. Alles, was du dort schreibst, ist öffentlich.
 
 ## Nutzung
 

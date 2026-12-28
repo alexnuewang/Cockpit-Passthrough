@@ -1,0 +1,74 @@
+name: Fehler melden
+description: Etwas funktioniert nicht oder anders als erwartet. (Report a bug, English is fine.)
+title: "[Fehler] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden! Je genauer die Angaben, desto schneller lässt sich der Fehler finden.
+        **Diese Meldung ist öffentlich.** Bitte keine Namen, Adressen, Passwörter oder andere private Daten hineinschreiben.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Steht im Fenstertitel und auf der Startseite.
+      placeholder: "zum Beispiel v63 Alpha"
+    validations:
+      required: true
+  - type: dropdown
+    id: brille
+    attributes:
+      label: Brille
+      options:
+        - Meta Quest oder Pico
+        - Pimax SLAM
+        - Pimax Lighthouse
+        - Andere Brille
+    validations:
+      required: true
+  - type: dropdown
+    id: bildquelle
+    attributes:
+      label: Bildquelle
+      options:
+        - Quest-Passthrough (Virtual Desktop)
+        - Webcam
+        - Handy als Webcam
+        - Weiß ich nicht
+    validations:
+      required: true
+  - type: input
+    id: spiel
+    attributes:
+      label: Spiel
+      description: Tritt der Fehler auch ohne Spiel auf, schreib „VR-Raum“ oder „ohne Spiel“.
+      placeholder: "zum Beispiel RaceRoom"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Was passiert?
+      description: Und was hättest du stattdessen erwartet?
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie lässt sich der Fehler auslösen?
+      placeholder: |
+        1. Spiel starten
+        2. Lenkradtaste drücken
+        3. ...
+  - type: textarea
+    id: geraete
+    attributes:
+      label: Weitere Geräte
+      description: Genaues Modell von Brille, Lenkrad und Webcam, falls es damit zu tun haben könnte.
+  - type: textarea
+    id: protokoll
+    attributes:
+      label: Protokoll oder Bilder
+      description: |
+        Hilft oft sehr: die Datei „Protokoll.txt“. Du findest sie im Programm im Reiter „Einstellungen“ über „Einstellungsordner“ (Ansicht „Alles“). Einfach hier hineinziehen, Bilder und kurze Videos auch. Bitte vorher durchsehen, weil alles öffentlich ist.
